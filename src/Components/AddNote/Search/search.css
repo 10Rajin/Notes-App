@@ -1,0 +1,13 @@
+.search-container {
+    display: flex;
+    align-items: center;
+    margin:16px auto;
+    background: var(--color-btn-variant);
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.search-container input{
+    background: transparent;
+    outline: none;
+}

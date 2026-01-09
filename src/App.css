@@ -1,0 +1,39 @@
+body {
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.flexcontainer {
+  display: flex;
+  gap: 10px;
+}
+
+.box {
+  width: 200px;
+  height: 200px;
+  border: 2px solid black;
+}
+
+.box1 {
+  width: 200px;
+  height: 200px;
+  border: 2px solid black;
+}
+
+.box2 {
+  width: 200px;
+  height: 200px;
+  border: 2px solid black;
+}
+.box3 {
+  width: 200px;
+  height: 200px;
+  border: 2px solid black;
+}
+
+.vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}

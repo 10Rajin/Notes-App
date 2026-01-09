@@ -1,0 +1,26 @@
+/* .note{
+    background: var(--color-note);
+    padding: 1rem;
+    border-radius: 10px;
+    min-height: 200px;
+    max-height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    word-wrap: break-word;
+} */
+.add-note{
+    background: var(--color-add);
+}
+textarea{
+    background: var(--color-add);
+    resize: none;
+}
+/* notefooter{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+} */
+.Show{
+    font-size: 3rem;
+}
